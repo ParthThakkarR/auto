@@ -1,0 +1,133 @@
+# ============================================================
+# AutoApply — Static Configuration
+# ============================================================
+
+# Company boards to monitor (Greenhouse/Lever tokens)
+company_boards:
+  greenhouse:
+    - openai
+    - anthropic
+    - stripe
+    - figma
+    - notion
+    - vercel
+    - supabase
+    - linear
+    - resend
+    - replit
+
+  lever:
+    - databricks
+    - scale
+    - anyscale
+    - cohere
+    - huggingface
+
+  ashby:
+    - ramp
+    - watershed
+    - airtable
+    - verkada
+    - retool
+
+  workable:
+    - taxfix
+    - blueground
+    - epignosis
+
+# LinkedIn scraper config
+linkedin:
+  locations:
+    - "India"
+    - "Remote"
+
+# Naukri scraper config
+naukri:
+  locations:
+    - "India"
+
+# Indeed scraper config
+indeed:
+  locations:
+    - "Remote"
+
+# Roles to accept (fuzzy matched)
+accepted_roles:
+  - AI Engineer
+  - ML Engineer
+  - Machine Learning Engineer
+  - Data Science Intern
+  - Data Scientist
+  - GenAI Intern
+  - Generative AI Engineer
+  - RAG Engineer
+  - Python Developer
+  - Backend Developer
+  - Backend Engineer
+  - Software Engineer
+  - Software Developer
+  - SDE Intern
+  - Software Engineering Intern
+  - Full Stack Developer
+  - Full Stack Engineer
+  - Research Engineer
+  - Applied Scientist
+  - NLP Engineer
+  - Computer Vision Engineer
+  - Deep Learning Engineer
+  - MLOps Engineer
+
+# Title keywords to reject
+rejected_title_keywords:
+  - Senior
+  - Lead
+  - Staff
+  - Principal
+  - Architect
+  - Manager
+  - Director
+  - VP
+  - Head of
+  - Chief
+
+# Maximum years of experience allowed
+max_experience_years: 2
+
+# Scraper settings
+scraper:
+  user_agents:
+    - "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+    - "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+    - "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+  max_retries: 3
+  timeout_seconds: 30
+
+# Resume tailoring rules
+tailoring:
+  # Never fabricate — only rewrite existing content
+  rules:
+    - "Never fabricate work experience"
+    - "Never invent projects or internships"
+    - "Never claim skills not present in master resume"
+    - "Only rewrite, reorder, and optimize existing content"
+    - "Inject ATS keywords naturally into existing descriptions"
+
+# Freshness decay rate for job ranking
+ranking:
+  freshness_decay_rate: 0.03
+
+# Default alert rules
+default_alerts:
+  min_match_score: 60
+  notify_priorities:
+    - high
+    - medium
+  channels:
+    - telegram
+
+# Interview Probability Engine weights
+interview_probability:
+  skill_weight: 0.40
+  project_weight: 0.30
+  company_weight: 0.20
+  freshness_weight: 0.10

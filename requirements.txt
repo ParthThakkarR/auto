@@ -1,0 +1,76 @@
+# === Core Framework ===
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.7.1
+
+# === Database ===
+sqlalchemy[asyncio]==2.0.36
+asyncpg==0.30.0
+alembic==1.14.1
+greenlet==3.1.1
+celery==5.4.0
+redis==5.2.0
+
+# === LLM Providers ===
+openai==1.58.1
+anthropic==0.40.0
+google-generativeai==0.8.4
+
+# === Embeddings & ML ===
+sentence-transformers==3.3.1
+torch>=2.5.0
+numpy
+scikit-learn
+rank-bm25==0.2.2
+
+# === Vector Databases ===
+qdrant-client==1.12.1
+# chromadb==0.5.23
+
+# === PDF Generation ===
+weasyprint==63.1
+jinja2==3.1.5
+
+# === Resume Parsing ===
+pymupdf==1.25.1
+python-docx==1.1.2
+PyPDF2==3.0.1
+
+# === Web Scraping ===
+httpx==0.28.1
+beautifulsoup4==4.12.3
+playwright==1.49.1
+lxml==5.3.0
+
+# === Telegram ===
+python-telegram-bot[job-queue]==21.9
+
+# === Scheduling ===
+apscheduler==3.10.4
+
+# === Google Sheets ===
+gspread==6.1.4
+google-auth==2.37.0
+
+# === Infrastructure ===
+tenacity==9.0.0
+python-multipart==0.0.20
+python-dotenv==1.0.1
+pyyaml==6.0.2
+aiofiles==24.1.0
+
+# === Monitoring & Logging ===
+structlog==24.4.0
+rich==13.9.4
+
+# === Security & Auth ===
+passlib[bcrypt]==1.7.4
+python-jose[cryptography]==3.3.0
+email-validator==2.1.1
+
+# === Utilities ===
+rapidfuzz==3.11.0
+hashlib-additional==1.0.1
+pytest==8.3.4
+pytest-asyncio==0.25.0
